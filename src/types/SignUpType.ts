@@ -1,0 +1,12 @@
+  
+
+
+export default  interface SigUpDataTypes {
+    name: string,
+      username?: string,
+      email: string,
+      dateOfBirth: Date,
+      gender: string, 
+      password: string,
+      rePassword: string,
+  }
